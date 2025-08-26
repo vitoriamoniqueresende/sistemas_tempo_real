@@ -1,2 +1,5 @@
-# sistemas_tempo_real
-CP1 - Semáforos no FreeRTOS Nome: Vitoria Monique Resende Rodrigues Sala: 5ECR RM:89182
+CP1 - Semáforos no FreeRTOS
+Nome: Lucas Bertini Alencar
+Sala: 5ECR
+RM: 86920
+![alt text](image-1.png)
